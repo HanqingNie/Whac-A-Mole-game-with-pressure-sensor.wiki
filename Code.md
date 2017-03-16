@@ -1,1 +1,1 @@
-My code can be found here:![code link](https://github.com/HanqingNie/Whac-A-Mole-game-with-pressure-sensor/blob/master/ECE387_midterm.ino)
+My code can be found [here](https://github.com/HanqingNie/Whac-A-Mole-game-with-pressure-sensor/blob/master/ECE387_midterm.ino):
